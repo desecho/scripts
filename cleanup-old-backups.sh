@@ -2,7 +2,7 @@
 set -euo pipefail
 
 BUCKET="s3://scrap-db-backups"
-DIRS=("games" "githubcontrib" "movies")
+DIRS=("games" "githubcontrib" "movies" "shows")
 MAX_AGE_MONTHS=6
 DRY_RUN=false
 
